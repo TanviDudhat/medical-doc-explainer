@@ -1,0 +1,8 @@
+.env
+google_credentials.json
+__pycache__/
+vectorstore/
+test_ocr.py
+blood_tests.txt
+*.pyc
+*.pyo
