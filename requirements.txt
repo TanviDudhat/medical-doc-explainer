@@ -14,3 +14,6 @@ pdfplumber
 pillow
 python-dotenv
 tf-keras
+reportlab
+easyocr
+google-cloud-vision

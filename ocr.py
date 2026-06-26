@@ -2,8 +2,13 @@ import pytesseract
 from PIL import Image
 import pdfplumber
 import os
+import platform
 
-pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+# Set tesseract path — works on both Windows and Linux
+if platform.system() == "Windows":
+    pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+# On Linux (HuggingFace) tesseract is installed via packages and found automatically
+
 
 def extract_text_from_image_pytesseract(image_path):
     """Extract text using pytesseract — works well for printed text"""
