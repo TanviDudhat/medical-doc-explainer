@@ -1,0 +1,23 @@
+Hemoglobin is a protein in red blood cells that carries oxygen. Normal hemoglobin levels are 13.0 to 17.5 g/dL for men and 12.0 to 15.5 g/dL for women. Low hemoglobin may indicate anemia. High hemoglobin may indicate dehydration or lung disease.
+
+Glucose is the main sugar found in blood. A fasting blood glucose level of 70 to 100 mg/dL is considered normal. Levels above 126 mg/dL may indicate diabetes. Levels between 100 and 125 mg/dL indicate prediabetes.
+
+Cholesterol is a fatty substance in the blood. Total cholesterol below 200 mg/dL is desirable. Levels between 200 and 239 mg/dL are borderline high. Levels of 240 mg/dL or above are considered high.
+
+WBC or white blood cell count measures the number of white blood cells in blood. Normal range is 4000 to 11000 cells per microliter. High WBC may indicate infection or inflammation. Low WBC may indicate bone marrow problems.
+
+RBC or red blood cell count measures the number of red blood cells. Normal range is 4.2 to 5.9 million cells per microliter. Low RBC may indicate anemia or blood loss.
+
+Platelet count measures the number of platelets in blood. Normal range is 150000 to 400000 per microliter. Low platelet count may cause bleeding problems. High platelet count may increase clotting risk.
+
+Creatinine is a waste product filtered by kidneys. Normal serum creatinine is 0.6 to 1.2 mg/dL for men and 0.5 to 1.1 mg/dL for women. High creatinine may indicate kidney disease or damage.
+
+Paracetamol is a common pain reliever and fever reducer. It is used to treat mild to moderate pain and fever. Standard adult dose is 500mg to 1000mg every 4 to 6 hours. Maximum daily dose is 4000mg. Overdose can cause serious liver damage.
+
+Amoxicillin is a penicillin antibiotic used to treat bacterial infections. It is commonly prescribed for ear infections, chest infections, and urinary tract infections. Common side effects include nausea, diarrhea, and skin rash.
+
+Ibuprofen is a nonsteroidal anti-inflammatory drug used to relieve pain, reduce fever, and decrease inflammation. Common uses include headache, toothache, back pain, and arthritis. It should be taken with food to reduce stomach irritation.
+
+Metformin is a medication used to treat type 2 diabetes. It helps control blood sugar levels. Common side effects include nausea, vomiting, and diarrhea. It should be taken with meals.
+
+Omeprazole is used to treat stomach acid problems including gastroesophageal reflux disease and stomach ulcers. It works by reducing the amount of acid the stomach produces.

@@ -1,0 +1,16 @@
+streamlit
+groq
+langchain==0.3.21
+langchain-core==0.3.48
+langchain-community==0.3.20
+langchain-huggingface==0.1.2
+langchain-chroma==0.1.4
+langchain-text-splitters
+langsmith==0.3.19
+chromadb
+sentence-transformers
+pytesseract
+pdfplumber
+pillow
+python-dotenv
+tf-keras

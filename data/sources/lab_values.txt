@@ -1,0 +1,27 @@
+Hemoglobin carries oxygen in red blood cells. Normal range for men is 13.0 to 17.5 g/dL and for women is 12.0 to 15.5 g/dL. Low hemoglobin indicates anemia which causes fatigue and weakness. High hemoglobin may indicate dehydration or lung disease.
+
+Glucose is the main energy source for the body. Fasting blood glucose normal range is 70 to 100 mg/dL. Levels between 100 and 125 mg/dL indicate prediabetes. Levels of 126 mg/dL or above on two separate tests indicate diabetes. Random blood glucose above 200 mg/dL with symptoms also indicates diabetes.
+
+Total cholesterol below 200 mg/dL is desirable. Levels between 200 and 239 mg/dL are borderline high. Levels of 240 mg/dL or above are high and increase risk of heart disease. HDL cholesterol above 60 mg/dL is protective. LDL cholesterol below 100 mg/dL is optimal.
+
+White blood cell count normal range is 4000 to 11000 cells per microliter. High WBC indicates infection, inflammation, or immune system disorder. Low WBC indicates bone marrow problems or autoimmune disease.
+
+Red blood cell count normal range is 4.2 to 5.9 million cells per microliter. Low RBC indicates anemia or blood loss. High RBC may indicate dehydration or lung disease.
+
+Platelet count normal range is 150000 to 400000 per microliter. Low platelet count called thrombocytopenia causes bleeding problems. High platelet count called thrombocytosis may increase clotting risk.
+
+Creatinine is a waste product filtered by kidneys. Normal serum creatinine is 0.6 to 1.2 mg/dL for men and 0.5 to 1.1 mg/dL for women. High creatinine indicates reduced kidney function or kidney disease.
+
+HbA1c measures average blood sugar over 2 to 3 months. Normal HbA1c is below 5.7 percent. Prediabetes range is 5.7 to 6.4 percent. Diabetes is diagnosed at 6.5 percent or above. It is used to monitor diabetes management.
+
+TSH or thyroid stimulating hormone normal range is 0.4 to 4.0 mIU/L. High TSH indicates hypothyroidism or underactive thyroid. Low TSH indicates hyperthyroidism or overactive thyroid.
+
+Sodium normal range is 136 to 145 mEq/L. Low sodium called hyponatremia causes confusion and seizures. High sodium called hypernatremia causes thirst and confusion.
+
+Potassium normal range is 3.5 to 5.0 mEq/L. Low potassium called hypokalemia causes muscle weakness and heart problems. High potassium called hyperkalemia can cause dangerous heart rhythm problems.
+
+Bilirubin total normal range is 0.2 to 1.2 mg/dL. High bilirubin causes jaundice which is yellowing of skin and eyes. It may indicate liver disease or bile duct problems.
+
+ALT or alanine aminotransferase normal range is 7 to 56 units per liter. High ALT indicates liver damage or disease. It is one of the main liver function tests.
+
+AST or aspartate aminotransferase normal range is 10 to 40 units per liter. High AST may indicate liver disease, heart attack, or muscle damage.
